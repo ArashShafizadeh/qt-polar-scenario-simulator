@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "name": "Harbor Approach Demo",
+  "updateRateHz": 60,
+  "targets": [
+    {
+      "id": "alpha",
+      "name": "ALPHA-01",
+      "color": "#78f55b",
+      "enabled": true,
+      "visible": true,
+      "locked": false,
+      "markerSize": 12,
+      "interpolation": "catmull-rom",
+      "waypoints": [
+        {"x": 1.1, "y": 1.2, "timeSeconds": 0.0},
+        {"x": 1.7, "y": 2.0, "timeSeconds": 2.0},
+        {"x": 2.3, "y": 3.0, "timeSeconds": 4.0},
+        {"x": 3.0, "y": 4.2, "timeSeconds": 6.0},
+        {"x": 3.8, "y": 5.5, "timeSeconds": 8.0}
+      ]
+    },
+    {
+      "id": "bravo",
+      "name": "BRAVO-02",
+      "color": "#ffbf32",
+      "enabled": true,
+      "visible": true,
+      "locked": false,
+      "markerSize": 12,
+      "interpolation": "catmull-rom",
+      "waypoints": [
+        {"x": 1.5, "y": -4.7, "timeSeconds": 0.0},
+        {"x": 2.4, "y": -3.8, "timeSeconds": 2.4},
+        {"x": 3.4, "y": -3.2, "timeSeconds": 4.8},
+        {"x": 4.2, "y": -2.0, "timeSeconds": 7.2}
+      ]
+    }
+  ]
+}
